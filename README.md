@@ -89,3 +89,17 @@ src/
 Developed as a Web Development Assignment.
 Amama Khalid
 24010101-011
+
+## Screenshots
+
+### 1. Home Page
+![Home Page](screenshots/01-home.png)
+
+### 2. Search and Filter
+![Search and Filter](screenshots/02-search-filter.png)
+
+### 3. Product Details
+![Product Details](screenshots/03-product-details.png)
+
+### 4. Shopping Cart
+![Shopping Cart](screenshots/04-shopping-cart.png)
